@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manashasekar.vercel.app/sitemap.xml
