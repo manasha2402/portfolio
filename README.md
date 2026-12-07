@@ -34,16 +34,16 @@ vercel.json / netlify.toml ← hosting config (SPA rewrites for case-study URLs)
 
 ## Deploy
 
-### Option A — Vercel (recommended, free)
+Live at **https://manashasekar.onrender.com**, hosted as a Render **Static Site** connected to
+`github.com/manasha2402/portfolio`.
+
+- Every push to `main` redeploys automatically.
+- Render settings: Build Command `npm install && npm run build`, Publish Directory `dist`.
+- Keep the rewrite rule `/*` → `/index.html` (Rewrite) so `/projects/...` links work on refresh.
+
+To publish a change:
 ```bash
-npx vercel          # first run: log in, accept defaults (framework: Vite)
-npx vercel --prod   # publishes to https://<project-name>.vercel.app
+git add .
+git commit -m "Describe the change"
+git push
 ```
-Or push this folder to a GitHub repo and import it at vercel.com/new.
-
-### Option B — Netlify Drop (no account setup beyond sign-up)
-Run `npm run build`, then drag the `dist/` folder onto https://app.netlify.com/drop.
-
-### After deploying
-Replace `https://manashasekar.vercel.app` with your real URL in `index.html`, `public/robots.txt`,
-`public/sitemap.xml` and `profile.siteUrl`, then redeploy.

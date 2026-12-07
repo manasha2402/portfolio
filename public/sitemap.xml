@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://manashasekar.vercel.app/</loc></url>
-  <url><loc>https://manashasekar.vercel.app/projects/distributed-music-streaming</loc></url>
+  <url><loc>https://manashasekar.onrender.com/</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/distributed-music-streaming</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/ohsnap</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/leafittous</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/triplay-ai</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/sports-league-management</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/distributed-transactions</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/virtual-calendar</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/go-context-switching</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/crypto-price-prediction</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/car-plate-detection</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/iot-water-monitoring</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/json-validator</loc></url>
+  <url><loc>https://manashasekar.onrender.com/projects/gomoku</loc></url>
 </urlset>

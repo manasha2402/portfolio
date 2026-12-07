@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manashasekar.vercel.app/sitemap.xml
+Sitemap: https://manashasekar.onrender.com/sitemap.xml

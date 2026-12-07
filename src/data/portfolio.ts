@@ -77,7 +77,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/manashasekar",
   github: "https://github.com/manasha2402" as string | undefined,
   resume: "/Manasha_Sekar_Resume.pdf",
-  siteUrl: "https://manashasekar.vercel.app", // TODO: update after deploying
+  siteUrl: "https://manashasekar.onrender.com",
   availability: "Graduating Dec 2026 · Open to full-time SWE roles",
   stats: [
     { value: "2+", label: "Years of industry experience" },
